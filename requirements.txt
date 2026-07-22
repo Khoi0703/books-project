@@ -1,0 +1,8 @@
+requests==2.31.0
+beautifulsoup4==4.12.2
+pydantic==2.5.0
+fastapi==0.108.0
+uvicorn==0.24.0
+openpyxl
+python-dotenv==1.0.0
+python-dotenv
