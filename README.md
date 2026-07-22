@@ -542,7 +542,7 @@ python run_rpa.py
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/<your-github-username>/books-project.git
+git clone https://github.com/Khoi0703/books-project.git
 cd books-project
 ```
 
