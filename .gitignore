@@ -1,0 +1,44 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Playwright (Part 4 RPA)
+/rpa/.cache/
+node_modules/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data outputs (uncomment if you don't want to commit generated data)
+# data/
+# html_backup/
+# output/
